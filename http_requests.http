@@ -1,0 +1,46 @@
+POST http://localhost:5001/register
+Content-Type: application/json
+
+{
+  "email": "test1@example.com",
+  "password": "password123"
+}
+
+###
+
+POST http://localhost:5001/ads
+Authorization: Basic dXNlckBleGFtcGxlLmNvbToxMjM0
+Content-Type: application/json
+
+{
+  "title": "Продам велосипед"
+}
+
+###
+
+GET http://localhost:5001/ads/1
+
+###
+
+PUT http://localhost:5001/ads/1
+Authorization: Basic dXNlckBleGFtcGxlLmNvbToxMjM0
+Content-Type: application/json
+
+{
+  "title": "Обновлённый заголовок",
+  "description": "Новое описание"
+}
+
+###
+DELETE http://localhost:5001/ads/1
+Authorization: Basic dXNlckBleGFtcGxlLmNvbToxMjM0
+
+###
+
+POST http://localhost:5001/register
+Content-Type: application/json
+
+{
+  "email": "user@example.com",
+  "password": "1234"
+}
